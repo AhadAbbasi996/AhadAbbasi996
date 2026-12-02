@@ -1,6 +1,6 @@
 <div align="center">
 
-<!-- Top Hacker Banner (Replace with a custom banner image if you upload one to your repo) -->
+<!-- Top Hacker Banner -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,50:450a0a,100:991b1b&height=220&section=header&text=AhadAbbasi996&fontSize=48&fontColor=22c55e&fontAlignY=45&desc=CYBERSECURITY%20%7C%20PENETRATION%20TESTING%20%7C%20RED%20TEAMING&descAlignY=68&descSize=16&descColor=ef4444" width="100%" />
 
 <!-- Big Centered Greeting Header -->
@@ -39,7 +39,7 @@
   </tr>
 </table>
 
-<!-- Right-Aligned Follow Me Section (Matching Reference Layout) -->
+<!-- Right-Aligned Follow Me Section -->
 <div align="right">
   <p><b>⚡ Follow Me on:</b></p>
   <a href="https://github.com/AhadAbbasi996">
@@ -51,7 +51,7 @@
   <a href="https://hackthebox.com">
     <img src="https://img.shields.io/badge/HACKTHEBOX-111111?style=for-the-badge&logo=hackthebox&logoColor=22c55e" alt="Hack The Box" />
   </a>
-  <!-- Replace # with your actual LinkedIn and Email links -->
+  <!-- Replace # with your actual LinkedIn profile URL -->
   <a href="#">
     <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=ef4444" alt="LinkedIn" />
   </a>
@@ -63,31 +63,31 @@
 
 ### 🛡️ Languages & Tools I Have Placed My Hands On
 
-<!-- Clean Icon Grid Matching Reference -->
+<!-- Clean Icon Grid -->
 <p>
-  <img src="https://skillicons.dev/icons?i=kali,linux,py,js,react,html,css,bash,github,vscode&theme=dark" alt="Languages and Tools" />
+  <img src="https://skillicons.dev/icons?i=kali,linux,py,js,html,css,bash,github&theme=dark" alt="Languages and Tools" />
 </p>
 
 <br/>
 
 ### ⚡ 📊 GitHub Stats
 
-<!-- 3-Column Stats Row Matching Reference -->
+<!-- Stats & Streak Row -->
 <p>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=AhadAbbasi996&show_icons=true&theme=dark&bg_color=0d1117&title_color=ef4444&icon_color=22c55e&text_color=e5e5e5&border_color=30363d" alt="AhadAbbasi996 GitHub Stats" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=AhadAbbasi996&show_icons=true&theme=dark&bg_color=0d1117&title_color=ef4444&icon_color=22c55e&text_color=e5e5e5&border_color=30363d" alt="AhadAbbasi996 GitHub Stats" />
   <img height="165em" src="https://streak-stats.demolab.com?user=AhadAbbasi996&theme=dark&background=0d1117&border=30363d&stroke=30363d&ring=ef4444&fire=ef4444&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=22c55e&sideLabels=a3a3a3&dates=737373" alt="GitHub Streak" />
 </p>
 
 <!-- Most Used Languages Card Centered Underneath -->
 <p>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhadAbbasi996&layout=compact&theme=dark&bg_color=0d1117&title_color=ef4444&text_color=e5e5e5&border_color=30363d" alt="Most Used Languages" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AhadAbbasi996&layout=compact&theme=dark&bg_color=0d1117&title_color=ef4444&text_color=e5e5e5&border_color=30363d" alt="Most Used Languages" />
 </p>
 
 <br/>
 
 ### 💻 Security Arsenal & Tech Stack:
 
-<!-- Multi-Row For-The-Badge Tech Stack Matching Reference -->
+<!-- Multi-Row For-The-Badge Tech Stack -->
 <p>
   <img src="https://img.shields.io/badge/KALI%20LINUX-0a0a0a?style=for-the-badge&logo=kalilinux&logoColor=ef4444" alt="Kali Linux" />
   <img src="https://img.shields.io/badge/BURP%20SUITE-0a0a0a?style=for-the-badge&logo=burpsuite&logoColor=ff6633" alt="Burp Suite" />
@@ -100,7 +100,6 @@
   <br/>
   <img src="https://img.shields.io/badge/PYTHON-0a0a0a?style=for-the-badge&logo=python&logoColor=22c55e" alt="Python" />
   <img src="https://img.shields.io/badge/JAVASCRIPT-0a0a0a?style=for-the-badge&logo=javascript&logoColor=facc15" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/REACT-0a0a0a?style=for-the-badge&logo=react&logoColor=38bdf8" alt="React" />
   <img src="https://img.shields.io/badge/HTML5-0a0a0a?style=for-the-badge&logo=html5&logoColor=ef4444" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-0a0a0a?style=for-the-badge&logo=css3&logoColor=38bdf8" alt="CSS3" />
   <img src="https://img.shields.io/badge/TRYHACKME-0a0a0a?style=for-the-badge&logo=tryhackme&logoColor=ef4444" alt="TryHackMe" />
@@ -112,7 +111,7 @@
 
 ---
 
-<!-- Side-by-Side Cards Matching "Top Contributed Repo" & "Random Dev Quote" -->
+<!-- Side-by-Side Cards: Certifications & Random Dev Quote -->
 <table>
   <tr>
     <th width="50%">📜 Certifications & Credentials</th>
