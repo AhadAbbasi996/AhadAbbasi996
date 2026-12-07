@@ -1,14 +1,14 @@
 <div align="center">
 
 <!-- Top Hacker Banner -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,50:450a0a,100:991b1b&height=220&section=header&text=AhadAbbasi996&fontSize=48&fontColor=22c55e&fontAlignY=45&desc=CYBERSECURITY%20%7C%20PENETRATION%20TESTING%20%7C%20RED%20TEAMING&descAlignY=68&descSize=16&descColor=ef4444" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0a,50:450a0a,100:991b1b&height=220&section=header&text=Abdul%20Ahad%20aka%20G4O5T&fontSize=44&fontColor=22c55e&fontAlignY=45&desc=CYBERSECURITY%20%7C%20PENETRATION%20TESTING%20%7C%20RED%20TEAMING&descAlignY=68&descSize=16&descColor=ef4444" width="100%" />
 
 <!-- Big Centered Greeting Header -->
-<h1>AhadAbbasi996 here 💀 !</h1>
+<h1>Abdul Ahad aka G4O5T here 💀 !</h1>
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/AhadAbbasi996">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=600&lines=Assalam-o-Alaikum+%F0%9F%91%8B+I'm+Abdul+Ahad+Abbasi;Offensive+Security+%26+Red+Team+Enthusiast;BS+Software+Engineering+%40+Air+University" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=EF4444&center=true&vCenter=true&width=600&lines=Assalam-o-Alaikum+%F0%9F%91%8B+I'm+Abdul+Ahad+aka+G4O5T;Offensive+Security+%26+Red+Team+Enthusiast;BS+Software+Engineering+%40+Air+University" alt="Typing SVG" />
 </a>
 
 </div>
@@ -28,7 +28,7 @@
       <p>💻 <b>Pursuing BS Software Engineering</b> at <b>Air University, Islamabad</b>.</p>
       <p>🎯 Focused on <b>Offensive Security, Penetration Testing, Web Application Security, and Red Team Operations</b>.</p>
       <p>🛡️ Completed Cybersecurity Internships at <b>ABHI Microfinance Bank (Head Office)</b> & <b>NetworkWalks IT Solutions & Training</b>.</p>
-      <p>🚩 <b>NUST DigiInn Cyber Range CTF</b> Final Round Qualifier & <b>Black Hat MEA CTF</b> Participant.</p>
+      <p>🚩 <b>NUST DigiInn Cyber Range CTF</b> Final Round Qualifier, <b>Black Hat MEA CTF</b> Participant, & <b>HackTheWeb 2026</b> Participant (organized by <b>Peshawar Pentesters</b>).</p>
       <p>🏛️ Serving as a <b>Provincial Member</b> at the <b>Pakistan Youth Parliament</b>.</p>
       <p>⚡ Ask me about <b>Penetration Testing, Linux, Vulnerability Assessment, Python Scripting, & Frontend/UI-UX</b>.</p>
       <p>🔥 <i>"Breaking systems ethically to build stronger defenses."</i></p>
@@ -111,11 +111,11 @@
 
 ---
 
-<!-- Side-by-Side Cards: Certifications & Random Dev Quote -->
+<!-- Side-by-Side Cards: Certifications & Short Hacker Quote -->
 <table>
   <tr>
-    <th width="50%">📜 Certifications & Credentials</th>
-    <th width="50%">💬 Random Dev / Hacker Quote</th>
+    <th width="52%">📜 Certifications & Credentials</th>
+    <th width="48%">💬 Quote</th>
   </tr>
   <tr>
     <td valign="top">
@@ -129,7 +129,10 @@
       </ul>
     </td>
     <td valign="center" align="center">
-      <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=dark&bg_color=0d1117&border_color=30363d&quote_color=e5e5e5&author_color=ef4444" alt="Random Dev Quote" />
+      <blockquote>
+        <p><b>"Think like an attacker, patch like a defender, automate like an engineer."</b></p>
+        <sub>— Abdul Ahad aka G4O5T</sub>
+      </blockquote>
     </td>
   </tr>
 </table>
