@@ -52,7 +52,7 @@
     <img src="https://img.shields.io/badge/HACKTHEBOX-111111?style=for-the-badge&logo=hackthebox&logoColor=22c55e" alt="Hack The Box" />
   </a>
   <!-- Replace # with your actual LinkedIn profile URL -->
-  <a href="#">
+  <a href="https://www.linkedin.com/in/abdul-ahad-abbasi">
     <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=ef4444" alt="LinkedIn" />
   </a>
 </div>
